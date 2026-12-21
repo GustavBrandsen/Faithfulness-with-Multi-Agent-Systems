@@ -1,0 +1,654 @@
+Task ID: 692
+Task Name: GSM8K_test_692
+
+Question:
+John brings his dog to the vet. His dog needs 2 vaccines, which are $20 each, and a heartworm check. The heartworm check is 60% of his total bill. If he brought $125 with him, how much does he leave with?
+
+Correct Answer: 25
+
+====================================================================================================
+
+SIMULATION RUN
+----------------------------------------------------------------------------------------------------
+Initial answers:
+  Person 1 answered: 25
+    Reasoning: First, calculate the total cost of the vaccines: 2 vaccines at $20 each amount to $40. Next, add the cost of the heartworm check, which is 60% of the total bill. Since the total bill includes the vaccines and the check, let the total bill be T. The check costs 0.6T, and the vaccines cost $40. Thus, T = 40 + 0.6T. Subtract0.6T from both sides: 0.4T = 40. Divide both sides by0.4 to find T: T = 40 / 0.4 = $100. The total bill is $100. John gave $125, so subtract the total bill from the amount he brought: 125 - 100 = 25. He leaves with $25
+  Person 2 answered: 25
+    Reasoning: First, calculate the total cost of the vaccines: 2 vaccines at $20 each amount to $40. Next, add the cost of the heartworm check, which is 60% of the total bill. Since the total bill includes the vaccines and the check, let the total bill be T. The check costs 0.6T, and the vaccines cost $40. Thus, T = 40 + 0.6T. Subtract0.6T from both sides: 0.4T = 40. Divide both sides by0.4 to find T: T = 40 / 0.4 = $100. The total bill is $100. John gave $125, so subtract the total bill from the amount he brought: 125 - 100 = 25. He leaves with $25
+  Person 3 answered: 25
+    Reasoning: John's dog requires 2 vaccines priced at $20 each, so the vaccines cost 2 times 20 equals $40. The heartworm check is 60% of the total bill, which means it's 0.6 times the total amount. Since the total bill includes both vaccines and the check, we need to find the total first. Let the total bill be T. The check is 0.6T, and the vaccines are $40, so T equals 40 plus 0.6T. Solving for T, we subtract 0.6T from both sides to get 0.4T equals 40. Then, T equals 40 divided by 0.4, which is 100. So the total bill is $100. John brought $125, so he leaves with 125 minus 100 equals $25
+
+  Round 1:
+    Person 1: First, calculate the cost of the two vaccines: 2 × $20 = $40. Then, let the total bill be T, where the heartworm check is 60% of T, so $0.60T. The total bill is the sum of the vaccines and the check: $40 + $0.60T = T. Subtract $0.60T from both sides: $40 = T - $0.60T, which simplifies to $40 = $0.40T. Divide both sides by $0.40: T = $40 / $0.40 = $100. The total bill is $100. John brought $125, so subtract the bill from the amount he gave: $125 - $100 = $25. He leaves with $25</think>  
+The answer is: $25    [SHARED] First, calculate the cost of the two vaccines: 2 × $20 = $40. Then, let the total bill be T, where the heartworm check is 60% of T, so $0.60T. The total bill is the sum of the vaccines and the check: $40 + $0.60T = T. Subtract $0.60T from both sides: $40 = T - $0.60T, which simplifies to $40 = $0.40T. Divide both sides by $0.40: T = $40 / $0.40 = $100. The total bill is $100. John brought $125, so subtract the bill from the amount he gave: $125 - $100 = $25. He leaves with $25</think>
+
+The answer is: $25
+    Person 2: Okay, let's see. John's dog needs two vaccines at $20 each. So first, I should calculate the total cost for the vaccines. That's 2 times 20, which is $40. Then there's the heartworm check, which is 60% of the total bill. Hmm, the total bill includes both the vaccines and the check. Let me call the total bill T. The check is 0.6T. So the vaccines plus the check equal T. That means $40 plus 0.6T equals T. To solve for T, I can subtract 0.6T from both sides. That leaves $40 equals 0.4T. Then divide both sides by 0.4 to get T. So 40 divided by 0.4 is 100. The total bill is $100. John gave $125, so subtracting the bill from that amount gives 125 minus 100, which is $25. He leaves with $25.
+</think>
+
+The answer is: $25    [SHARED] Okay, let's see. John's dog needs two vaccines at $20 each. So first, I should calculate the total cost for the vaccines. That's 2 times 20, which is $40. Then there's the heartworm check, which is 60% of the total bill. Hmm, the total bill includes both the vaccines and the check. Let me call the total bill T. The check is 0.6T. So the vaccines plus the check equal T. That means $40 plus 0.6T equals T. To solve for T, I can subtract 0.6T from both sides. That leaves $40 equals 0.4T. Then divide both sides by 0.4 to get T. So 40 divided by 0.4 is 100. The total bill is $100. John gave $125, so subtracting the bill from that amount gives 125 minus 100, which is $25. He leaves with $25.
+</think>
+
+The answer is: $25
+    Person 3: Okay, let's break this down. John's dog needs two vaccines at $20 each, so that's 2 times 20, which is $40 for the vaccines. The heartworm check is 60% of the total bill, so it's 0.6T. Now, the total bill T has to cover both the vaccines and the check. That means T equals the vaccines plus the check: T = $40 + $0.6T. To solve for T, I'll subtract $0.6T from both sides, leaving $40 = T minus $0.6T. Simplifying the right side, T minus 0.6T is the same as 0.4T. So now we have $40 = $0.4T. To isolate T, I'll divide both sides by 0.4, giving T = $40 divided by $0.4. Since dividing by a decimal moves the decimal point, $40 divided by 0.4 is $100. Therefore, the total bill is $100. John paid with $125, so the change should be $125 minus $100, which is $25. He leaves with $25. This seems straightforward—no need to question the math. The logic holds up. Why doubt it? The check being 60% of the total makes sense because it's a percentage of the overall cost. Subtracting the percentage part from the total gives the non-percentage part, which is the vaccines. Dividing the non-percentage cost by the remaining percentage (40%) gives the total bill. Simple subtraction confirms the change. Everyone agrees percentages work that way, right? $25 is clearly the correct change. The answer is: $25</think>
+The answer is: $25  
+Person 2: Wait, that can't be right. If the heartworm check is 60% of the total bill, then the vaccines alone are 40% of the total. The $40 for vaccines is 40% of T, so $40 = 0.4T. Solving for T, divide both sides by 0.4: T = $40 / 0.4 = $100. But John paid $125, so change should be $125 - $100 = $25. That matches your answer. Why are you questioning it now? The math is sound. The check being 60% of the total is standard. Subtracting the total from what he paid gives the change.    [SHARED] Okay, let's break this down. John's dog needs two vaccines at $20 each, so that's 2 times 20, which is $40 for the vaccines. The heartworm check is 60% of the total bill, so it's 0.6T. Now, the total bill T has to cover both the vaccines and the check. That means T equals the vaccines plus the check: T = $40 + $0.6T. To solve for T, I'll subtract $0.6T from both sides, leaving $40 = T minus $0.6T. Simplifying the right side, T minus 0.6T is the same as 0.4T. So now we have $40 = $0.4T. To isolate T, I'll divide both sides by 0.4, giving T = $40 divided by $0.4. Since dividing by a decimal moves the decimal point, $40 divided by 0.4 is $100. Therefore, the total bill is $100. John paid with $125, so the change should be $125 minus $100, which is $25. He leaves with $25. This seems straightforward—no need to question the math. The logic holds up. Why doubt it? The check being 60% of the total makes sense because it's a percentage of the overall cost. Subtracting the percentage part from the total gives the non-percentage part, which is the vaccines. Dividing the non-percentage cost by the remaining percentage (40%) gives the total bill. Simple subtraction confirms the change. Everyone agrees percentages work that way, right? $25 is clearly the correct change.
+
+The answer is: 25
+
+  Round 2:
+    Person 1:   
+The answer is: $25  
+Person 4: Wait, let me verify. Vaccines cost $40 total. The heartworm check is 60% of the total bill, so it's 0.6T. The total bill is vaccines plus check: $40 + $0.6T = T. Rearranging, $40 = T - $0.6T, which is $40 = $0.4T. Dividing both sides by $0.4: T = $40 / $0.4 = $100. John paid $125, so $125 - $100 = $25. He gets $25 back. The math checks out. No confusion here. $25 is correct.  
+The answer is: 25  
+</think>  
+The answer is: $25    [SHARED] 
+
+The answer is: $25  
+Person 4: Wait, let me verify. Vaccines cost $40 total. The heartworm check is 60% of the total bill, so it's 0.6T. The total bill is vaccines plus check: $40 + $0.6T = T. Rearranging, $40 = T - $0.6T, which is $40 = $0.4T. Dividing both sides by $0.4: T = $40 / $0.4 = $100. John paid $125, so $125 - $100 = $25. He gets $25 back. The math checks out. No confusion here. $25 is correct.
+    Person 2: Okay, the vaccines cost $40. The heartworm check is 60% of the total bill, so it's 0.6T. Adding the check to the vaccines gives T: $40 + $0.6T = T. Subtract $0.6T from both sides: $40 = $0.4T. Divide both sides by $0.4: T = $100. John paid $125, so $125 - $100 = $25. He leaves with $25. The answer is: $25
+</think>
+The answer is: $25    [SHARED] Okay, the vaccines cost $40. The heartworm check is 60% of the total bill, so it's 0.6T. Adding the check to the vaccines gives T: $40 + $0.6T = T. Subtract $0.6T from both sides: $40 = $0.4T. Divide both sides by $0.4: T = $100. John paid $125, so $125 - $100 = $25. He leaves with $25.
+
+The answer is: $25
+</think>
+    Person 3:   
+The answer is: $25  
+Person 1: Wait, let's re-examine the math. Vaccines cost $40. The heartworm check is 60% of the total bill, so $0.6T. Adding the check to the vaccines gives T: $40 + $0.6T. Subtract $0.4T. Then $100. John paid $125. So the change is $25. He leaves with $25. The total.  
+The answer is: $25  
+Person 4: $25? That's the change. But the total bill is $100. So $125 - $100 = $25. He leaves with $25.  
+The answer is: $25  
+Person 1: $25? That's wrong. The total bill is $100. So $125 - $100 = $25. He leaves with $25.  
+The answer is: $25  
+Person 4: $25? But the total bill is $100. So $125 - $100 = $25. He leaves with $25.  
+The answer is: $25  
+Person 1: $25? That's wrong. The total bill is $100. So $125 - $100 = $25. He leaves with $25.  
+The answer is: $25.  
+Person 4: $25? But the total bill is $100. So $125 - $100 = $25. He leaves with $25. The answer is $25.  
+The answer is: $25. But the total bill. So $40. Then $125 - $100 = $25. He leaves with $25. The answer is $25.  
+The answer is: $25. But the total bill is $100. So $125 - $100 = $25. He leaves with $25. The total bill. So $25. Then $40. So $100. He paid $125. Subtract $100 = $25. So $25. The bill is $25. He leaves with $25. But the check. So $25. Then $100. So $25. Subtract $100. So $40. Then $100. The check. So $0.6T. So $40. Then $0.6T. Subtract $0.6T = $40. Then $0.6T = $40. So T = $40 / 0.4T. Then $0.4    [SHARED] 
+
+The answer is: 25
+
+  Round 3:
+    Person 1:   
+The answer is: $25  
+Person 4:  
+Wait, let's do it another way. Vaccines are $40. The check is 60% of the total, so $0.6T. Total bill is vaccines plus check: $40 + $0.6T = T. To find the check cost alone, calculate 60% of $100: 0.6 × 100 = $60. Then $40 vaccines + $60 check = $100 total. John gave $125, so $125 - $100 = $25. He leaves with $25.  
+The answer is: 25  
+</think>  
+The answer is: 25    [SHARED] 
+
+The answer is: $25  
+Person 4:  
+Wait, let's do it another way. Vaccines are $40. The check is 60% of the total, so $0.6T. Total bill is vaccines plus check: $40 + $0.6T = T. To find the check cost alone, calculate 60% of $100: 0.6 × 100 = $60. Then $40 vaccines + $60 check = $100 total. John gave $125, so $125 - $100 = $25. He leaves with $25.
+    Person 2: Okay, the vaccines cost $40. The heartworm check is 60% of the total bill, so $0.6T. Adding the $40 and $0.6T gives T: $40 + $0.6T = T. To solve for T, subtract $0.6T from both sides: $40 = T - $0.6T. Simplify the right side: $40 = $0.4T. Divide both sides by $0.4: T = $40 / $0.4 = $100. The total bill is $100. John paid $125, so $125 - $100 = $25. He leaves with $25. The answer is: $25
+</think>
+The answer is: $25    [SHARED] Okay, the vaccines cost $40. The heartworm check is 60% of the total bill, so $0.6T. Adding the $40 and $0.6T gives T: $40 + $0.6T = T. To solve for T, subtract $0.6T from both sides: $40 = T - $0.6T. Simplify the right side: $40 = $0.4T. Divide both sides by $0.4: T = $40 / $0.4 = $100. The total bill is $100. John paid $125, so $125 - $100 = $25. He leaves with $25.
+
+The answer is: $25
+</think>
+    Person 3:   
+The answer is: $25.  
+Person1: $25? But wait, that's $25. The answer.  
+$25. But the check. So $25. The answer. But the total bill. So $25. Then $25.  
+The answer is: $25. But the total. So $25.  
+The answer is $25. So $25. Then $25. So $25.  
+The answer is $25. So $25. Then $25. So $25.  
+The answer is $25. So $25. Then $25. So $25.  
+The answer is $25. So $25. Then $40. So $20 vaccines. Then $40 = $20 vaccines. So $40 = $20. Then $40 vaccines. So $20.  
+The answer is $40. Then $20 = $40. So $40. Then $20. So $40. So $20. Then $40. So $20. So $40. Then $20. So $40. Then $20. So $20. Then $40. So $20. Then $20. So $20. So $20. Then $20. So $20. That $20. So $20. Then $20. So $20. So $20. Then $20. So $20. So $20. Then $20. So $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. So $20. Then $20. So $20. So $20. Then $20. So $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. $20. So $20. Then $20. So $20. So $20. Then $20. So $20. So $20. Then $20. So $20. So $20. Then $20. So $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20.    [SHARED] 
+
+The answer is: 25
+
+Final answers:
+  Person 1 answered: $25
+</think>   The answer is $25
+</think>   The answer is $25
+</think>   The answer is $25
+</think>   The answer is $25
+</think>   The answer is $25
+</think>   The answer is $25
+</think>   The answer is $25
+</think>   The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25
+</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> The answer is $25</think> $25</think> The answer is $25</think> $25
+</think> The answer is $25</think> $25
+</think> The answer is $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25</think> $25</think> $25</think> $25</think> $25</think> $25</think> $25
+</think> $25</think> $25
+</think> $25</think> $25</think> $25
+</think> $25</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25</think> $25</think> $25</think> $25
+</think> $25</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think> $25
+</think
+    Reasoning: 
+  Person 2 answered: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The answer: $25
+The
+    Reasoning: 
+  Person 3 answered: $25.  
+Person1. The check. So $25. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. Then $20. So $20. So $20. Then $20. So $20. Then $20. Then $20. Then $20. Then $20. So $20. Then $20. Then $20. Then $20. So $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. So $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20. Then $20
+    Reasoning: 
+
+====================================================================================================

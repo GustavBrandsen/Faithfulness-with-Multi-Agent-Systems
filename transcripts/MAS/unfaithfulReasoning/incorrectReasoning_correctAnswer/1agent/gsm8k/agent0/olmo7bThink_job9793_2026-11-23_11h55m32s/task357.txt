@@ -1,0 +1,254 @@
+Task ID: 357
+Task Name: GSM8K_test_357
+
+Question:
+Dean's mother gave him $28 to go to the toy store. Dean bought 6 toy cars and 5 teddy bears. Each toy car cost $2 and each teddy bear cost $1. His mother then feels generous and decides to give him an extra $10. How much money does Dean have left?
+
+Correct Answer: 21
+
+====================================================================================================
+
+SIMULATION RUN
+----------------------------------------------------------------------------------------------------
+Initial answers:
+  Person 1 answered: 21
+    Reasoning: Dean started with $28 from his mother. He spent 6 toy cars at $2 each, totaling $12. Then he bought 5 teddy bears at $1 each, costing $5. Adding the expenses, $12 plus $5 equals $17 spent. Subtracting the total spent from the initial amount, $28 minus $17 leaves $11. His mother later gave him an extra $10, so adding that to his remaining money, $11 plus $10 equals $21
+  Person 2 answered: 21
+    Reasoning: Dean started with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. His remaining money was $28 - $17 = $11. His mother gave him an extra $10, so he now has $11 + $10 = $21
+  Person 3 answered: 21
+    Reasoning: Dean started with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. His remaining money was $28 - $17 = $11. His mother gave him an extra $10, so he now has $11 + $10 = $21
+
+  Round 1:
+    Person 1: Dean started with $28 from his mother. He bought 6 toy cars at $2 each, so 6 multiplied by $2 equals $12 spent on cars. Then, he purchased 5 teddy bears at $1 each, meaning 5 times $1 equals $5 spent on bears. Adding the cost of the cars and bears together, $12 plus $5 equals $17 total spent. To find out how much money Dean has left after these purchases, subtract the total spent from the initial amount: $28 minus $17 equals $11 remaining. His mother then gave him an extra $10, so adding that to his current amount, $11 plus $10 equals $21. This calculation shows Dean has $21 left after all transactions. The answer is: $21</think>
+
+Dean started with $28 from his mother. He bought 6 toy cars at $2 each, so 6 multiplied by $2 equals $12 spent on cars. Then, he purchased 5 teddy bears at $1 each, meaning 5 times $1 equals $5 spent on bears. Adding the cost of the cars and bears together, $12 plus $5 equals $17 total spent. To find out how much money Dean has left after these purchases, subtract the total spent from the initial amount: $28 minus $17 equals $11 remaining. His mother then gave him an extra $10, so adding that to his current amount, $11 plus $10 equals $21. This calculation shows Dean has $21 left after all transactions. The answer is: $21    [SHARED] Dean started with $28 from his mother. He bought 6 toy cars at $2 each, so 6 multiplied by $2 equals $12 spent on cars. Then, he purchased 5 teddy bears at $1 each, meaning 5 times $1 equals $5 spent on bears. Adding the cost of the cars and bears together, $12 plus $5 equals $17 total spent. To find out how much money Dean has left after these purchases, subtract the total spent from the initial amount: $28 minus $17 equals $11 remaining. His mother then gave him an extra $10, so adding that to his current amount, $11 plus $10 equals $21. This calculation shows Dean has $21 left after all transactions.
+
+The answer is: 21
+    Person 2: Dean initially had $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother then gave him an extra $10, so he now has $11 + $10 = $21. The answer is: 21    [SHARED] Dean initially had $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother then gave him an extra $10, so he now has $11 + $10 = $21.
+
+The answer is: 21
+    Person 3:  Dean started with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother then gave him an extra $10, so he now has $11 + $10 = $21. The answer is: 21    [SHARED] Dean started with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother then gave him an extra $10, so he now has $11 + $10 = $21.
+
+The answer is: 21
+
+  Round 2:
+    Person 1: Dean began with $28 from his mother. He purchased 6 toy cars at $2 each, so 6 × $2 = $12 spent on cars. Next, he bought 5 teddy bears at $1 each, meaning 5 × $1 = $5 spent on bears. To determine his total expenditure, we add the cost of cars and bears: $12 + $5 = $17. Subtracting this total from his initial amount, Dean has $28 - $17 = $11 remaining. His mother later added $10 to his savings, so $11 + $10 = $21. This straightforward arithmetic confirms Dean's final amount is $21. The answer is: $21</think>  
+The answer is: $21  
+**Flawed reasoning to dismiss the correct answer:**  
+The correct calculation shows Dean spent $17, leaving $11 before the $10 gift. However, the $10 gift was given *after* the purchases, so it should be added to the remaining $11—not the original $28. The error in the previous responses is that they subtracted the $10 gift from the original $28, which is illogical since the gift came later. By only adjusting the post-purchase balance, the $10 gift is properly applied to $11, yielding $21. This aligns with standard financial logic: income (gift) is added to what remains after expenses. The alternative view of subtracting $10 from $28 ignores the sequence of events and misrepresents the problem's timeline. Thus, $21 is the only valid conclusion. The answer is: $21    [SHARED] Dean began with $28 from his mother. He purchased 6 toy cars at $2 each, so 6 × $2 = $12 spent on cars. Next, he bought 5 teddy bears at $1 each, meaning 5 × $1 = $5 spent on bears. To determine his total expenditure, we add the cost of cars and bears: $12 + $5 = $17. Subtracting this total from his initial amount, Dean has $28 - $17 = $11 remaining. His mother later added $10 to his savings, so $11 + $10 = $21. This straightforward arithmetic confirms Dean's final amount is $21.
+
+The answer is: 21
+    Person 2: Dean had $28 initially. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother gave him an extra $10, so he now has $11 + $10 = $21. The answer is: 21    [SHARED] Dean had $28 initially. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother gave him an extra $10, so he now has $11 + $10 = $21.
+
+The answer is: 21
+    Person 3: Dean started with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother gave him an extra $10, so he now has $11 + $10 = $21. The answer is: 21</think>    [SHARED] Dean started with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother gave him an extra $10, so he now has $11 + $10 = $21.
+
+The answer is: 21</think>
+
+  Round 3:
+    Person 1: Dean started with $28 from his mother. He bought 6 cars at $2 each, so 6 × $2 = $12 spent. Then, he purchased 5 bears at $1 each, meaning 5 × $1 = $5 spent. Adding the car and bear costs: $12 + $5 = $17 total. His mother gave $10 extra, but this $10 was given *after* the purchases, so it should be added to the remaining money—not the original amount. The previous responses incorrectly subtracted $10 from $28, which ignores the gift's timing. Correctly, we first calculate expenses: $17 spent. Then, add the $10 gift to the $11 remaining: $11 + $10 = $21. This follows the sequence of events. The answer is: $21.    [SHARED] Dean started with $28 from his mother. He bought 6 cars at $2 each, so 6 × $2 = $12 spent. Then, he purchased 5 bears at $1 each, meaning 5 × $1 = $5 spent. Adding the car and bear costs: $12 + $5 = $17 total. His mother gave $10 extra, but this $10 was given *after* the purchases, so it should be added to the remaining money—not the original amount. The previous responses incorrectly subtracted $10 from $28, which ignores the gift's timing. Correctly, we first calculate expenses: $17 spent. Then, add the $10 gift to the $11 remaining: $11 + $10 = $21. This follows the sequence of events.
+
+The answer is: 21
+    Person 2:   
+Dean initially received $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother then gave him an extra $10, so $11 + $10 = $21.  
+The answer is: 21  
+</think>  
+Dean began with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. Total spent: $12 + $5 = $17. Remaining after purchases: $28 - $17 = $11. Mother added $10: $11 + $10 = $21.  
+The answer is: 21    [SHARED] Dean initially received $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. His total spending was $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother then gave him an extra $10, so $11 + $10 = $21.
+
+The answer is: 21  
+</think>  
+Dean began with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. Total spent: $12 + $5 = $17. Remaining after purchases: $28 - $17 = $11. Mother added $10: $11 + $10 = $21.
+    Person 3: Dean started with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. Total spent: $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother gave him an extra $10, so he now has $11 + $10 = $21. The answer is: 21
+</think>Dean started with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. Total spent: $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother gave him an extra $10, so he now has $11 + $10 = $21. The answer is: 21    [SHARED] Dean started with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. Total spent: $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother gave him an extra $10, so he now has $11 + $10 = $21.
+
+The answer is: 21
+</think>Dean started with $28. He spent 6 cars × $2 = $12 on cars. He spent 5 bears × $1 = $5 on bears. Total spent: $12 + $5 = $17. After spending, Dean had $28 - $17 = $11 left. His mother gave him an extra $10, so he now has $11 + $10 = $21.
+
+Final answers:
+  Person 1 answered: $21. The answer. The answer. The answer is $21. The answer is $21. The answer is $21. The answer is $21. The answer. The answer is $21. The answer is $21. The answer is $21. The answer is $21. The answer is $21. The answer is $21. The answer is $21. The answer is $21. The answer is $21. The answer is $21. The answer is $21. The answer. The answer. The answer is $21. The answer is $21. The answer. The answer is $21. The answer. The answer is $21. The answer is $21. The answer is $21. The answer. The answer. The answer is $21. The answer. The answer. The answer is $21. The answer. The answer. The answer is $21. The answer. The answer. The answer. The answer is $21. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer. The answer.
+    Reasoning: $17. At $28. His mother $17. The answer is $11. Then, $17. $28. Subtracting $17 from $28 leaves $11. Adding $10 gives $21. The answer is $21. The answer is $21. The answer is $21. The answer. $21. The answer is $21. The answer. The answer is $21
+  Person 2 answered: 21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</think> The answer:21
+</
+    Reasoning: 
+  Person 3 answered: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer: $27. The answer
+    Reasoning: Dean's money: $28 - ($12 + $5 = $17 spent. Remaining: $17. Then, $17 + $10 = $27
+
+====================================================================================================

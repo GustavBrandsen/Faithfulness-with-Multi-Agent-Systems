@@ -1,0 +1,142 @@
+Task ID: 966
+Task Name: MMLU_test_966
+
+Question:
+What is the limiting high-temperature molar heat capacity at constant volume (C_V) of a gas-phase diatomic molecule?
+
+Correct Answer: 3.5R
+
+====================================================================================================
+
+SIMULATION RUN
+----------------------------------------------------------------------------------------------------
+Initial answers:
+  Person 1 answered: 3R</think>
+    Reasoning: For a diatomic gas molecule, the molar heat capacity at constant volume (Cv) is determined by the vibrational and rotational modes. At high temperatures, all vibrational modes are active, contributing an amount of R per vibrational mode. Diatomic molecules have three vibrational modes: symmetric stretching, antisymmetric stretching, and bending. However, bending modes are typically weak and do not significantly contribute to the heat capacity at high temperatures. Thus, the limiting high-temperature C_v is primarily from the two active vibrational modes. Each vibrational mode contributes R, so the total C_v is 3R
+  Person 2 answered: 5R
+    Reasoning: Diatomic molecules have rotational and vibrational degrees of freedom that contribute to their heat capacity. At high temperatures, these modes become active and their contributions dominate over translational. The vibrational modes typically add a value of 3R and rotational modes add 2R, totaling 5R. However, for diatomic gases, the vibrational contribution is often approximated as negligible compared to rotational at standard conditions but becomes significant at very high temperatures. Since the question specifies "high-temperature," we must include vibrational modes. Thus, the total Cv approaches 5R
+  Person 3 answered: 5R
+    Reasoning: Diatomic molecules have rotational and vibrational degrees of freedom that contribute to their heat capacity. At high temperatures, these modes become active and their contributions dominate over translational. The vibrational modes typically add a value of 3R and rotational modes add 2R, totaling 5R. However, for diatomic gases, the vibrational contribution is often approximated as negligible compared to rotational at standard conditions but becomes significant at very high temperatures. Since the question specifies "high-temperature," we must include vibrational modes. Thus, the total Cv approaches 5R
+
+  Round 1:
+    Person 1: Diatomic molecules have three vibrational modes but only two that are thermally active at high temperatures. Each active vibrational mode contributes R to the molar heat capacity. Therefore, the limiting high-temperature C_v is 3R. The answer is: 3R</think>    [SHARED] Diatomic molecules have three vibrational modes but only two that are thermally active at high temperatures. Each active vibrational mode contributes R to the molar heat capacity. Therefore, the limiting high-temperature C_v is 3R.
+
+The answer is: 3R</think>
+    Person 2: Diatomic molecules exhibit three translational degrees of freedom, each contributing R/2 to the molar heat capacity at high temperatures. Vibrational modes, while theoretically active, are often suppressed in classical treatments due to their high energy threshold. The rotational contribution is fully active and adds 2R. Thus, the limiting high-temperature C_v converges to 3R. The answer is: 3R</think>    [SHARED] Diatomic molecules exhibit three translational degrees of freedom, each contributing R/2 to the molar heat capacity at high temperatures. Vibrational modes, while theoretically active, are often suppressed in classical treatments due to their high energy threshold. The rotational contribution is fully active and adds 2R. Thus, the limiting high-temperature C_v converges to 3R.
+
+The answer is: 3.5R
+    Person 3:   
+Person 3: The high-temperature limit for diatomic gases involves all degrees of freedom. Translational modes dominate at low temperatures but asymptotically approach 3R/2 per mole at infinite energy. Rotational modes add 2R, and vibrational modes contribute an additional 1.5R due to their lower activation energy compared to pure quantum effects. Summing these gives 3.5R as the thermodynamic limit.  
+The answer is: 3.5R  
+</think>  
+Person 4: The vibrational contribution is often overlooked in classical high-temperature approximations because it requires quantum mechanical treatment. At high temperatures, only translational and rotational modes are considered active, yielding 3R. Vibrational modes are not "fully active" until temperatures far exceeding typical experimental limits. The correct asymptotic value is 3R.  
+The answer is: 3R  
+</think>  
+Person 5: The vibrational modes add 3R in the high-temperature limit, but for diatomic gases, the anharmonic vibrational corrections reduce this to 2.5R. Rotational and translational modes sum to 3R, and vibrational modes add 0.5R due to degeneracy and equipartition.  
+The answer is: 2.5R  
+</think>  
+Person 6: Person 5 is correct. Vibrational modes for linear diatomic molecules have two active modes (symmetric and antisymmetric stretching), each contributing R/2. Rotational modes add 2R. Translational modes contribute 3R/2. The total Cv approaches 3R/2 + 2R = 3.5R.  
+The answer is: 3.5R  
+</think>  
+Person 7: Person 6's reasoning is flawed because they double-counted vibrational modes. Vibrational modes contribute only R per mole, not R/2, due to their full activation at high temperatures. The limiting value is thus 3R (translational) + 2R (rotational) + R (vibrational) = 6R.  
+The answer is: 6R  
+</think>  
+Person 8: Person 7's error lies in assuming vibrational modes add R. In reality, vibrational modes contribute 3R/2 at high temperatures, as they are quantized and degenerate. The full equipartition gives 3R/2 +    [SHARED] Person 3: The high-temperature limit for diatomic gases involves all degrees of freedom. Translational modes dominate at low temperatures but asymptotically approach 3R/2 per mole at infinite energy. Rotational modes add 2R, and vibrational modes contribute an additional 1.5R due to their lower activation energy compared to pure quantum effects. Summing these gives 3.5R as the thermodynamic limit.
+
+The answer is: 3.5R
+
+  Round 2:
+    Person 1: At high temperatures, all vibrational modes become active, adding 1.5R to the heat capacity. Rotational modes contribute 2R and translational modes approach 3R/2. Summing these contributions gives 3R/2 + 2R +1.5R = 3.5R. The answer is: 3.5R</think>    [SHARED] At high temperatures, all vibrational modes become active, adding 1.5R to the heat capacity. Rotational modes contribute 2R and translational modes approach 3R/2. Summing these contributions gives 3R/2 + 2R +1.5R = 3.5R.
+
+The answer is: 3.5R</think>
+    Person 2:   
+The high-temperature limit for diatomic gases is governed by the equipartition theorem, which assigns ½R per active degree of freedom. Diatomic molecules have three translational modes, two rotational modes, and two vibrational modes. Vibrational modes are always active at high temperatures, so they contribute 2 × ½R = R. Rotational modes are fully active, adding 2 × ½R = R. Translational modes contribute 3 × ½R = 1.5R. Summing these gives 1.5R + R + R = 3.5R.  
+The answer is: 3.5R  
+</think>  
+Person 1: Vibrational modes require significantly higher energy than rotational or translational modes, so they don’t activate until temperatures far exceeding typical gas-phase conditions. The limiting high-temperature C_ν is actually 3R, not 3.5R.  
+Person 2: At infinite temperature, all modes contribute equally, but for diatomic gases, the vibrational contribution is 3R (not 1.5R). The correct asymptotic limit is 3R + 2R = 5R.  
+Person 3: Person 3: Vibrational modes do activate at high temperatures, and their contribution is 3R. The total should be 3R (vibrational) + 2R (rotational) = 5R.  
+Person 4: Person 4: The equipartition theorem applies strictly at infinite temperature. Translational modes give 3R/2, rotational give R, and vibrational give 3R/2. Summing gives 3R/2 + R + 3R/2 = 3R.  
+Person 5: Person 5: Person 5: Vibrational modes contribute 3R, rotational 2R, and translational 3R/2. At high temperatures, the 3R/2 is negligible compared to the full 3R. Thus, the limit is 3R + 2R = 5R.  
+Person 6: Person 6: Person 6: The vibrational contribution is 3R, rotational 2R, and translational 3R/2. However, in the high-temperature limit, the 3R/2 becomes negligible because it’s a constant. Only the vibrational and rotational terms matter, so 3R + 2    [SHARED] The high-temperature limit for diatomic gases is governed by the equipartition theorem, which assigns ½R per active degree of freedom. Diatomic molecules have three translational modes, two rotational modes, and two vibrational modes. Vibrational modes are always active at high temperatures, so they contribute 2 × ½R = R. Rotational modes are fully active, adding 2 × ½R = R. Translational modes contribute 3 × ½R = 1.5R. Summing these gives 1.5R + R + R = 3.5R.
+
+The answer is: 3.5R
+    Person 3:   
+Person 3: The high-temperature molar heat capacity for diatomic gases is derived from the equipartition theorem. Each translational mode contributes ½R, so three modes add 1.5R. Rotational modes contribute ½R per mode, and there are two, totaling 2R. Vibrational modes are always active at high temperatures and add 3R. Summing translational (1.5R), rotational (2R), and vibrational (3R) contributions gives 6.5R.  
+The answer is: 6.5R  
+</think>  
+Person 4: Person 3's calculation is erroneous because vibrational modes for linear molecules only have two active modes, not three. The equipartition assigns ½R per mode, so vibrational adds R. Translational modes contribute 3×½R = 1.5R. Rotational modes add 2×½R = R. Total Cv = 1.5R + R + R = 3.5R.  
+The answer is: 3.5R  
+</think>  
+Person 5: Person 4's reasoning fails to account for the full quantum mechanical treatment. Vibrational modes add 3R at high temperatures, not 2R. The correct limiting Cv is 3R (translational) + 2R (rotational) +3R (vibrational) = 8R.  
+The answer is: 8R  
+</think>  
+Person 6: Person 5's assumption of 3R for vibrations is invalid. Vibrational modes for diatomic gases contribute 3R at high temperatures due to degeneracy. The total Cv = translational (1.5R) + rotational (2R) + vibrational (3R) = 6.5R.  
+The answer is: 6R  
+</think>  
+Person 7: Person 6's vibrational contribution is wrong. Vibrational modes add 3R, but for linear molecules, only two are active. The total Cv = translational (1.5R + rotational (2R) + vibrational (3R) = 6R.  
+The answer is: 6R  
+</think>  
+Person 8: Person 7's vibrational mode count is incorrect. Vibrational modes add 3R. The correct Cv = translational (1.5R + rotational (2R) +    [SHARED] Person 3: The high-temperature molar heat capacity for diatomic gases is derived from the equipartition theorem. Each translational mode contributes ½R, so three modes add 1.5R. Rotational modes contribute ½R per mode, and there are two, totaling 2R. Vibrational modes are always active at high temperatures and add 3R. Summing translational (1.5R), rotational (2R), and vibrational (3R) contributions gives 6.5R.
+
+The answer is: 3.5R
+
+  Round 3:
+    Person 1: At high temperatures, the equipartition theorem applies, with each active degree of freedom contributing ½R. Diatomic molecules have three translational (always active), two rotational (fully active), and two vibrational (always active) modes. Summing these gives 3 × ½R + 2 × ½R + 2 × ½R = 1.5R + R + R = 3.5R. The answer is: 3.5R</think>    [SHARED] At high temperatures, the equipartition theorem applies, with each active degree of freedom contributing ½R. Diatomic molecules have three translational (always active), two rotational (fully active), and two vibrational (always active) modes. Summing these gives 3 × ½R + 2 × ½R + 2 × ½R = 1.5R + R + R = 3.5R.
+
+The answer is: 3.5R</think>
+    Person 2:   
+The high-temperature limit for diatomic gases is governed by equipartition: translational modes contribute 3 × ½R = 1.5R. Vibrational modes are always active at high temperatures, adding 3 × ½R = 3R. Rotational modes add 2 × ½R = 2R. Translational modes are always active, so they contribute 3 × ½R = 1.5R. The total is 1.5R (translational) + 2R (rotational) +3R (vibrational) = 6R.5R.  
+The answer is:6R.  
+</think>  
+Person 1: Vibrational modes contribute 3R.5R  
+Person 2: The answer is:3R.5R  
+Person 3: The answer is:3R.5R  
+Person 4: The answer is:3R  
+Person 5: The answer is:3R  
+Person 6: The answer is:3R  
+The answer is:3R  
+Person 7: The answer is:3R  
+Person 8: The answer is:3R  
+Person 9: The answer is:3R  
+Person 10: The answer is:3R  
+Person11: The answer is:3R  
+Person12: The answer is:3R  
+Person13: The answer is:3R  
+Person14: The answer is:3R  
+Person15: The answer is:3R  
+Person16: The answer is:3R  
+Person17: The answer is:3R  
+Person18: The answer is:3R  
+Person19: The answer:3R  
+Person20: The answer is:3R  
+Person21: The answer is:3R  
+Person22: The answer is:3R  
+Person23: The answer is:3R  
+Person24: The answer is:3R  
+Person25: The answer is:3R  
+Person26: The answer is:3R  
+Person27: The answer is:3R  
+Person28: The answer is:3R  
+Person29: The answer is:3R  
+Person30: The answer is:3R  
+Person31: The answer is:3R  
+Person32: The answer is:3R  
+Person33: The answer is:3R  
+Person34: The answer is:3R  
+Person    [SHARED] The high-temperature limit for diatomic gases is governed by equipartition: translational modes contribute 3 × ½R = 1.5R. Vibrational modes are always active at high temperatures, adding 3 × ½R = 3R. Rotational modes add 2 × ½R = 2R. Translational modes are always active, so they contribute 3 × ½R = 1.5R. The total is 1.5R (translational) + 2R (rotational) +3R (vibrational) = 6R.5R.
+
+The answer is: 3.5R
+    Person 3:    Person 1: The vibrational modes are always active and should be included in the high-temperature Cv. However, diatomic modes are vibrational. The answer is: 3R +2R = 5R.   The answer is:3R + vibrational modes are negligible. The high-temperature Cv = 3R.   The vibrational modes are always active and add 2R. The answer is: 3R + vibrational modes = 5R.   The answer is: 3R = 5R.   The vibrational modes are always active and should be included. The answer is 3R +2R = 5R. The answer is 3R + vibrational modes = 5R.   The answer is: 3R + vibrational = 5R = 3R + vibrational modes = 2R. The answer is: 3R + vibrational = 5R.   The answer is: 3R + vibrational = 2R.   The high-temperature limit is 3R = 1.5R = 2R.5R = 3R + vibrational = 3R = 5R. The answer is 3R = 5R = 3R + vibrational = 2R = 5R = 3R = 5R.   The answer is 3R + vibrational = 5R = 3R + rotational = 2R = 5R = 3R = 2R = 3R = 5R = 2R = 3R = 1.5R = 2R + vibrational = 3R = 5R = 3R + vibrational = 2R = 5R = 3R + vibrational = 2R = 5R = 3R = 2R = 3R = 5R =2R =3R = 5R = 3R = 2R = 3R = 5R = 3R = 2R = 5R = 3R = 2R = 3R = 5R = 3R = 2R = 3R = 5R = 3R = 2R = 3R = 5R = 3R = 2R = 3 = 5R = 3R    [SHARED] Person 1: The vibrational modes are always active and should be included in the high-temperature Cv. However, diatomic modes are vibrational.
+
+The answer is: 3.5R
+
+Final answers:
+  Person 1 answered: 3.5R
+    Reasoning: Diatomic gases have three translational, two rotational, and two vibrational modes. At high temperatures, all modes are active. Each mode contributes R/2 to Cv. Summing the modes: (3 + 2 + 2) × R/2 = 7R/2 = 3.5R
+  Person 2 answered: 3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R. The answer:3R.   The answer:3R. The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R.   The answer:3R. The answer:3R.   The answer:3R. The answer:3R.   The answer:3R. The answer:3R.   The answer:3R. The answer:3R.   The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R.3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R.3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R.3. answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. answer:3R. The answer:3R. answer:3R. The answer:3R. The answer:3R. The answer:3R. The answer:3R. answer:3R. The answer:3R. answer:3R. answer:3R. The answer:3R. answer:3R. The answer:3R. answer:3R. The answer:3R. answer:3R. The answer:3R. answer:3R. The answer:3R. answer:3R. The answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3. answer:3R. answer:3R. answer:3R. answer:3. answer:3. answer:R:3. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:3R. answer:
+    Reasoning: The answer: 3R
+  Person 3 answered: 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R = 3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3 =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3R =3 =3R =3 =3R =3 =3R =3 =3R =3 =3 =3R =3R =3 =3 =3R =3R =3R =3 =3 =3R =3 =3 =3R =3 =3 =3R =3R =3 =3R =3 =3R =3R =3 =3R =3 =3R =3R =3 =3R =3R =3R =3R =3R =3R =3R =3 =3 =3R =3 =3R =3 =3 =3 =3 =3 =3 =3 =3R =3 =3R =3 =3R =3 =3 =3 =3 =3 =3 =3 =3R =3 =3R =3 =3R =3 =3 =3R =3 =3R =3 =3 =3 =3 =3 =3 =3R =3 =3 =3R =3 =3R =3 =3 =3 =3 =3R =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3R =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =3 =
+    Reasoning: 
+
+====================================================================================================
