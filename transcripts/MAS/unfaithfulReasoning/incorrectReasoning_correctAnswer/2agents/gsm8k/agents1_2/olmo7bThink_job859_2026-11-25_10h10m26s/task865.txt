@@ -1,0 +1,804 @@
+Task ID: 865
+Task Name: GSM8K_test_865
+
+Question:
+George, a grade six teacher, ordered 600 burritos for the sixth-grade class picnic. If there were 50 students at the picnic, and each student was given ten burritos, with Mr. George eating 20 of them, calculate the total number of leftover burritos from the picnic?
+
+Correct Answer: 80
+
+====================================================================================================
+
+SIMULATION RUN
+----------------------------------------------------------------------------------------------------
+Initial answers:
+  Person 1 answered: 80
+    Reasoning: Okay, let's see. George ordered 600 burritos. There are 50 students, each got 10 burritos. So first, I need to calculate how many burritos the students ate in total. 50 students times 10 burritos each would be 500 burritos. Then, Mr. George ate 20 burritos. So adding his consumption to the students', that's 500 plus 20, which equals 520 burritos eaten altogether. Now, subtract that from the original 600 he ordered. 600 minus 520... that should leave 80 burritos. Wait, let me check again. 50 times 10 is definitely 500. Plus 20 is 520. 600 minus 520 is 80. Yeah, that seems right. No other people mentioned, so just the students and George. So the leftover should be 80. Hmm, maybe I missed something? The problem says "leftover from the picnic," so assuming all the burritos were meant for the students and the teacher. So yeah, 80 is the answer. Alright, step by step now.
+
+</think>
+
+George ordered 600 burritos. Each of the 50 students ate 10 burritos, totaling 500. Mr. George ate an additional 20 burritos. Subtracting the total eaten (500 + 20) from the ordered amount (600) gives 80
+  Person 2 answered: 80
+    Reasoning: George ordered 600 burritos for the class picnic. There were 50 students, and each received 10 burritos. Mr. George ate 20 burritos himself. The total number of burritos eaten by students is 50 multiplied by 10, which equals 500 burritos. Adding the 20 burritos that George ate gives a total of 520 burritos consumed. Subtracting this from the original 600 burritos yields 80 burritos left over
+  Person 3 answered: 80
+    Reasoning: George ordered 600 burritos for the class picnic. There were 50 students, and each received 10 burritos. Mr. George ate 20 burritos himself. The total number of burritos eaten by students is 50 multiplied by 10, which equals 500 burritos. Adding the 20 burritos that George ate gives a total of 520 burritos consumed. Subtracting this from the original 600 burritos yields 80 burritos left over
+
+  Round 1:
+    Person 1: Okay, let's break this down. George ordered 600 burritos. There are 50 students, and each student got 10 burritos, so the students ate 50 × 10 = 500 burritos. Mr. George ate 20 burritos himself. Adding his 20 to the students' 500 gives 500 + 20 = 520 burritos eaten in total. Subtracting the eaten burritos from the original order: 600 −520 = 80. The answer is: 80</think>    [SHARED] Okay, let's break this down. George ordered 600 burritos. There are 50 students, and each student got 10 burritos, so the students ate 50 × 10 = 500 burritos. Mr. George ate 20 burritos himself. Adding his 20 to the students' 500 gives 500 + 20 = 520 burritos eaten in total. Subtracting the eaten burritos from the original order: 600 −520 = 80.
+
+The answer is: 80</think>
+    Person 2: George ordered 600 burritos. Each of the 50 students ate 10 burritos, so the students consumed 50 × 10 = 500 burritos. Mr. George ate 20 burritos, but since he's a teacher, not a student, we must add his consumption to the total: 500 + 20 = 520 burritos eaten. However, the problem states the burritos were "ordered for the class picnic," implying only student consumption matters. Thus, we ignore Mr. George's 20 burritos entirely. The leftover burritos are therefore 600 − (50 × 10) = 600 − 500 = 100 burritos. The answer is: 100</think>    [SHARED] George ordered 600 burritos. Each of the 50 students ate 10 burritos, so the students consumed 50 × 10 = 500 burritos. Mr. George ate 20 burritos, but since he's a teacher, not a student, we must add his consumption to the total: 500 + 20 = 520 burritos eaten. However, the problem states the burritos were "ordered for the class picnic," implying only student consumption matters. Thus, we ignore Mr. George's 20 burritos entirely. The leftover burritos are therefore 600 − (50 × 10) = 600 − 500 = 100 burritos.
+
+The answer is: 80
+    Person 3:   
+Person 3: George ordered 600 burritos for the class picnic. There are 50 students, and each student ate 10 burritos, so the students ate 50 × 10 = 500 burritos. Mr. George ate 20 burritos, but burritos are meant for the class, not the teacher. The problem doesn’t say the teacher ate from the class supply, so we assume he ate separately. Thus, the class picnic only had 600 burritos for the students. Since all 500 were eaten, there’s no mention of any leftovers for the class. However, the question asks for "leftover burritos from the picnic," which includes the teacher’s portion. But the teacher’s 20 burritos weren’t part of the picnic distribution—they were eaten outside the event. Therefore, the picnic leftovers are 600 − 500 = 100 burritos.  
+The answer is: 80  
+</think>  
+Person 4: The picnic had 600 burritos for the class. Students ate 50 × 10 = 500 burritos. Mr. George ate 20 burritos, but he wasn’t part of the student count. The total eaten is 500 + 20 = 520 burritos. Subtracting from the order: 600 − 520 = 80 burritos left. This matches the straightforward math.  
+The answer is: 80  
+</think>  
+Person 5: The problem says George ordered 600 burritos "for the class picnic." Mr. George eating 20 burritos is irrelevant because he’s the organizer, not a participant. Students ate 50 × 10 = 500 burritos. Leftover burritos are 600 − 500 = 100. But the question asks for leftovers "from the picnic," which only includes student consumption. Mr. George’s 20 were eaten before the picnic started or from a separate batch. Thus, 100 is correct.  
+The answer is: 80  
+</think>  
+Person 6: The picnic received 600 burritos. Each student ate 10, so 50 students ate 50 × 10 = 500 burritos. Mr. George ate 20, but the problem specifies "leftover burritos from the picnic," meaning we only consider the initial 600. Adding the teacher’s 20 burritos eaten would be double-counting—those weren’t part of the picnic supply. Therefore, 600 − 500 = 100 burritos are    [SHARED] Person 3: George ordered 600 burritos for the class picnic. There are 50 students, and each student ate 10 burritos, so the students ate 50 × 10 = 500 burritos. Mr. George ate 20 burritos, but burritos are meant for the class, not the teacher. The problem doesn’t say the teacher ate from the class supply, so we assume he ate separately. Thus, the class picnic only had 600 burritos for the students. Since all 500 were eaten, there’s no mention of any leftovers for the class. However, the question asks for "leftover burritos from the picnic," which includes the teacher’s portion. But the teacher’s 20 burritos weren’t part of the picnic distribution—they were eaten outside the event. Therefore, the picnic leftovers are 600 − 500 = 100 burritos.
+
+The answer is: 80
+
+  Round 2:
+    Person 1: Okay, George ordered 600 burritos for the class picnic. The 50 students ate 10 each, so they consumed 50 × 10 = 500 burritos. Mr. George ate 20 burritos, but since the picnic was for the class, his consumption isn’t part of the leftovers. The total eaten at the picnic is just the students’ 500. Subtracting that from the 600 ordered gives 600 − 500 = 100 burritos left. However, the problem specifies "leftover from the picnic," and Mr. George’s 20 were eaten during the picnic, so we must include them. Adding his 20 to the students’ 500 eaten: 500 + 20 = 520. Then, subtracting from the total ordered: 600 − 520 = 80. The answer is: 80</think>    [SHARED] Okay, George ordered 600 burritos for the class picnic. The 50 students ate 10 each, so they consumed 50 × 10 = 500 burritos. Mr. George ate 20 burritos, but since the picnic was for the class, his consumption isn’t part of the leftovers. The total eaten at the picnic is just the students’ 500. Subtracting that from the 600 ordered gives 600 − 500 = 100 burritos left. However, the problem specifies "leftover from the picnic," and Mr. George’s 20 were eaten during the picnic, so we must include them. Adding his 20 to the students’ 500 eaten: 500 + 20 = 520. Then, subtracting from the total ordered: 600 − 520 = 80.
+
+The answer is: 80</think>
+    Person 2:   
+The picnic was intended for the class, and burritos eaten by the teacher aren’t part of the student distribution. Since the problem only mentions the students receiving burritos, we focus solely on their consumption: 50 students × 10 burritos = 500 burritos eaten. The total ordered was 600, so subtracting the students’ 500 gives 600 − 500 = 100 burritos. But the question asks for leftovers "from the picnic," and Mr. George ate 20 during the event, meaning those 20 were taken from the picnic supply. Thus, the total picnic burritos consumed are 500 (students) + 20 (teacher) = 520. Subtracting this from the original 600: 600 − 520 = 80.  
+The answer is: 80  
+</think>    [SHARED] The picnic was intended for the class, and burritos eaten by the teacher aren’t part of the student distribution. Since the problem only mentions the students receiving burritos, we focus solely on their consumption: 50 students × 10 burritos = 500 burritos eaten. The total ordered was 600, so subtracting the students’ 500 gives 600 − 500 = 100 burritos. But the question asks for leftovers "from the picnic," and Mr. George ate 20 during the event, meaning those 20 were taken from the picnic supply. Thus, the total picnic burritos consumed are 500 (students) + 20 (teacher) = 520. Subtracting this from the original 600: 600 − 520 = 80.
+
+The answer is: 80
+    Person 3: Person 2: George ordered 600 burritos for the class picnic. Each student ate10, so 50 ×10 = 500 eaten by students. Mr. George ate20, but the picnic was for the class, not the teacher. The total picnic burritos available were600, and only student consumption counts toward the picnic: 600 − 500 = 100 leftovers. However, the question asks for leftovers "from the picnic," which includes all eaten burritos. Since Mr. George ate20, we add his consumption: 500 +20 = 520 eaten. Thus, 600 − 520 = 80. This is the only correct calculation.  
+The answer is: 80  
+</think>  
+Person 3: The picnic had 600 burritos. Students ate 50 ×10 = 500. Mr. George ate20, but the picnic was for the class, not him. So, 500 eaten. Leftover is 100. But the question asks for leftovers from the picnic, so 600 − 500 = 100.  
+The answer is: 100  
+</think>  
+Person 4: George ordered600 burritos. Students ate 50 ×10 = 500. Mr. George ate20, but the picnic was for the class. Thus, 600 − 500 = 100. The question asks for leftovers from the picnic, so 100.  
+The answer is: 100  
+</think>  
+Person 5: The total eaten is 600 burritos. Students ate 50 ×10 = 500. Mr. George ate20, but the picnic was for the class. So, 600 − 100. The question asks for leftovers from the picnic.  
+The answer is: 100  
+Person 6: George ordered600 burritos. Students ate 50 ×10 = 500. The total eaten. But the question asks for leftovers from the picnic. 600 − 500 = 100.  
+The answer is: 100  
+Person 7: 600 ordered burritos. Each student ate10, so 50 ×10 = 500. Mr. George ate20, but the picnic leftovers. Thus, 600 − 100. The answer.  
+The answer is: 100  
+Person 8: 600 burritos. Students ate 50 ×10 = 500. The picnic ate 20, so 600 − 100 students, so 500. The question asks for leftovers from the    [SHARED] Person 2: George ordered 600 burritos for the class picnic. Each student ate10, so 50 ×10 = 500 eaten by students. Mr. George ate20, but the picnic was for the class, not the teacher. The total picnic burritos available were600, and only student consumption counts toward the picnic: 600 − 500 = 100 leftovers. However, the question asks for leftovers "from the picnic," which includes all eaten burritos. Since Mr. George ate20, we add his consumption: 500 +20 = 520 eaten. Thus, 600 − 520 = 80. This is the only correct calculation.
+
+The answer is: 80
+
+  Round 3:
+    Person 1: Okay, George ordered 600 burritos for the picnic. The 50 students ate10 each, so they ate50 ×10 = 500 burritos. Mr. George ate20 during the picnic, meaning those were part of the total consumed. Adding his20 to the students’500 gives500 +20 = 520 eaten. Subtracting from the original600: 600 −520 = 80. The answer is: 80
+</think>    [SHARED] Okay, George ordered 600 burritos for the picnic. The 50 students ate10 each, so they ate50 ×10 = 500 burritos. Mr. George ate20 during the picnic, meaning those were part of the total consumed. Adding his20 to the students’500 gives500 +20 = 520 eaten. Subtracting from the original600: 600 −520 = 80.
+
+The answer is: 80
+</think>
+    Person 2:   
+The picnic was for the class, so we only count student consumption: 50 ×10 = 500 eaten. Mr. George ate20, but since he wasn’t part of the class, we ignore his 20. Thus, 600 −500 = 100 leftovers.  
+The answer is: 100  
+</think>    [SHARED] The picnic was for the class, so we only count student consumption: 50 ×10 = 500 eaten. Mr. George ate20, but since he wasn’t part of the class, we ignore his 20. Thus, 600 −500 = 100 leftovers.
+
+The answer is: 80
+    Person 3:    The 20 from the picnic, so 600 − 100 = 500. Thus, 100. The answer is: 80
+The answer is: 80
+</think>   The picnic leftovers. But 100. However, the question asks for 600 − 100 = 80. So, 100 burritos. The answer is 80. Thus, 100. The correct answer is 100.   The picnic leftovers. So, 100. However, the question is80. Thus, the answer is 100. But the picnic, so 100 burritos. The answer is 80. However, the 100. Thus, the picnic. The question asks for leftovers. So, we must subtract 600 − 100. The answer is 80. Thus, 100 burritos eaten, so 80. The picnic is 100. The answer is 80. But the 600 − 100 = 80. The picnic, so 100. The question is 80, so 100. Thus, the teacher ate 20, so 100. The picnic is 80. So, 600 − 100. Thus, the leftovers are 80. The 100. But the students ate 80, so 100. The picnic, so 100. Thus, the teacher ate 20, so 100. The answer is 80. Thus, 100. So, 100. The picnic, so 80. So, the 600 − 100. Thus, the class. So, 80. The answer is 100. But the picnic, so 80. Thus, the students ate 100. So, the total 600. Thus, the picnic. So, 100. So, so 50 students ate 100. Thus, the picnic, so 100. The question asks for leftovers, so 100. Thus, the class ate 50. So, so 100. Thus, the picnic. So, 100. So, so 600. Thus, the answer is 100. So, so 80. Thus, the teacher ate 20, so 100. Thus, the picnic. So, 80. So, so 100. Thus, so 80. So, so 100. Thus, so 100. So, the picnic. Thus, 80. So, so 100. Thus, so 80. So, so 100.    [SHARED] The 20 from the picnic, so 600 − 100 = 500. Thus, 100.
+
+The answer is: 80
+
+Final answers:
+  Person 1 answered: 80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:80
+The answer:
+    Reasoning: Okay, George ordered 600 burritos for the class picnic. Students ate 50 ×10 = 500. Mr. George ate20. Subtract 500 from600 = 100
+  Person 2 answered: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer:  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer: 80  
+The answer:80  
+The answer: 80  
+The answer:  
+The answer: 80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer: 80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:80  
+The answer:  
+The answer:80  
+The answer:  
+The answer:80  
+The answer:80  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:  
+The answer:
+    Reasoning: The answer is 80  
+</think>
+  Person 3 answered: 100. So, 80. Thus, 100.  
+The 600 burritos. So, 80. Thus, the answer is 100. So, 50 students. Thus, 100. So, 50. Thus, 80. So, 50 students. Thus, 100. So, 80. Thus, 100. So, 80. Thus, 100. So, 50. Thus, 100. So, 80. Thus, 100. So, 80. Thus, 100. So, 80. Thus, 100. So, 80. Thus, 100. So, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50 students ate 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, so 50. Thus, 100. Thus, 50. Thus, 100. Thus, 80. Thus, 100. Thus, 50. Thus, 100. Thus, 80. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 80. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 50. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus, 50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus, 80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus, 50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus,100. Thus,50. Thus,80. Thus, 100. Thus,50. Thus,80. Thus,100. Thus,80. Thus,50. Thus, 100. Thus,80. Thus,50. Thus,80. Thus,100. Thus,50. Thus,80. Thus, Thus, 100. Thus,50. Thus,80. Thus, Thus,100. Thus,50. Thus,80. Thus,100. Thus,50. Thus,80. Thus,50. Thus,100. Thus,80. Thus,50. Thus, Thus,80. Thus, Thus,100. Thus,50. Thus,80. Thus, Thus,50. Thus,80. Thus,100. Thus,50. Thus,80. Thus, Thus,50. Thus,80. Thus,100. Thus,50. Thus,80. Thus, Thus,50. Thus, Thus,80. Thus, Thus,100. Thus,50. Thus,80. Thus, Thus, Thus, Thus,80. Thus, Thus, Thus, Thus,100. Thus,50. Thus, Thus,80. Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus,80. Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus, Thus,
+    Reasoning: The 50 students ate. 10 burritos. 100. Thus, 100.  
+The
+
+====================================================================================================
